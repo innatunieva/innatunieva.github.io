@@ -7,6 +7,15 @@
   place_de: Helgoland, Deutschland
   alt: Red cliffs rise above the blue sea on Helgoland.
   alt_de: Rote Klippen ragen auf Helgoland aus dem blauen Meer.
+- image: /Gallery/Germany/SouthernGermany/DSC_1017-Enhanced-NR-3_1092x720.jpg
+  width: 1092
+  height: 720
+  title: A castle beneath the cliffs
+  title_de: Ein Schloss unter den Felsen
+  place: Southern Germany
+  place_de: Süddeutschland
+  alt: A pale castle rises above wooded slopes beneath a rocky ridge.
+  alt_de: Ein helles Schloss ragt über bewaldeten Hängen unter einem felsigen Bergrücken auf.
 - image: /Gallery/CzechRepublic/SouthBohemia/DSC_3542_1080x720.jpg
   width: 1080
   height: 720
@@ -25,15 +34,15 @@
   place_de: Helgoland, Deutschland
   alt: A white gull in profile against coastal grasses and blue water.
   alt_de: Eine weiße Möwe im Profil vor Küstengräsern und blauem Wasser.
-- image: /Gallery/Germany/SouthernGermany/DSC_1017-Enhanced-NR-3_1092x720.jpg
-  width: 1092
-  height: 720
-  title: A castle beneath the cliffs
-  title_de: Ein Schloss unter den Felsen
-  place: Southern Germany
-  place_de: Süddeutschland
-  alt: A pale castle rises above wooded slopes beneath a rocky ridge.
-  alt_de: Ein helles Schloss ragt über bewaldeten Hängen unter einem felsigen Bergrücken auf.
+- image: /assets/images/Armenia_front.jpg
+  width: 750
+  height: 501
+  title: Beyond the hills
+  title_de: Hinter den Hügeln
+  place: Armenia
+  place_de: Armenien
+  alt: Green hills and a distant mountain ridge beneath low clouds.
+  alt_de: Grüne Hügel und ein ferner Gebirgskamm unter tiefen Wolken.
 - image: /assets/images/Portugal_front.jpg
   width: 750
   height: 500
