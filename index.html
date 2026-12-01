@@ -4,14 +4,12 @@ nav-name: home
 description: A selection of landscape, wildlife, and travel photographs by Inessa Hajek.
 ---
 <section class="portfolio-home" aria-label="Photographs" data-de-label="Fotografien">
-  <div class="featured-grid" data-lightbox>
+  <div class="featured-grid">
     {% for photo in site.data.featured %}
     <figure{% if forloop.first %} class="featured-lead"{% endif %}>
-      <a href="{{ photo.image }}" data-pswp-width="{{ photo.width }}" data-pswp-height="{{ photo.height }}">
-        <img src="{{ photo.image }}" width="{{ photo.width }}" height="{{ photo.height }}"
-          alt="{{ photo.alt | escape }}" data-de-alt="{{ photo.alt_de | escape }}"
-          {% if forloop.first %}fetchpriority="high"{% else %}loading="lazy"{% endif %} decoding="async">
-      </a>
+      <img src="{{ photo.image }}" width="{{ photo.width }}" height="{{ photo.height }}"
+        alt="{{ photo.alt | escape }}" data-de-alt="{{ photo.alt_de | escape }}"
+        {% if forloop.first %}fetchpriority="high"{% else %}loading="lazy"{% endif %} decoding="async">
       <figcaption>
         <span data-de="{{ photo.title_de | escape }}">{{ photo.title }}</span>
         <span data-de="{{ photo.place_de | escape }}">{{ photo.place }}</span>
