@@ -1,27 +1,29 @@
-{% assign pswp-gallery-properties = include %}
-<div class="pswp-gallery" id="{{ pswp-gallery-properties.name }}" data-lightbox>
-            {% assign photo_number = 0 %}
-            {% for file in site.static_files %}
-            {% assign filepathwithoutextension = file.path | replace: file.extname,"" %}
-                {% assign filenameparts = filepathwithoutextension | split: "/" %}
-                {% assign filename = filenameparts[-1] %}
-                {% assign dirpath = filepathwithoutextension | replace: filename,"" %}
-                {% if dirpath == pswp-gallery-properties.directory %}
-                  {% assign pieces = filename | split: "_" %}
-                  {% if pieces[-1] != "thumb" %}
-                    {% assign proportions = pieces[-1] | split: "x" %}
-                    {% assign width = proportions[0] %}
-                    {% assign height = proportions[1] %}
-                    {% assign thumb-file = filepathwithoutextension | append: "_thumb" | append: file.extname %}
-                        {% assign photo_number = photo_number | plus: 1 %}
-                        <a  href="{{ file.path }}"
-                            aria-label="View photo {{ photo_number }}"
-                            data-de-label="Foto {{ photo_number }} ansehen"
-                            data-pswp-width="{{ width }}"
-                            data-pswp-height="{{ height }}">
-                          <img src="{{ thumb-file }}" alt="" loading="lazy" decoding="async">
-                        </a>
-                  {% endif %}
-                {% endif %}
-            {% endfor %}
+{% assign photo_number = 0 %}
+{% capture gallery_photos %}
+  {% for file in site.static_files %}
+    {% assign path_without_extension = file.path | replace: file.extname, "" %}
+    {% assign filename = path_without_extension | split: "/" | last %}
+    {% assign directory = path_without_extension | replace: filename, "" %}
+    {% if directory == include.directory %}
+      {% assign size = filename | split: "_" | last %}
+      {% if size != "thumb" %}
+        {% assign dimensions = size | split: "x" %}
+        {% assign thumbnail = path_without_extension | append: "_thumb" | append: file.extname %}
+        {% assign photo_number = photo_number | plus: 1 %}
+        <a href="{{ file.path }}"
+           aria-label="View photo {{ photo_number }}"
+           data-de-label="Foto {{ photo_number }} ansehen"
+           data-pswp-width="{{ dimensions[0] }}"
+           data-pswp-height="{{ dimensions[1] }}">
+          <img src="{{ thumbnail }}" alt="" width="{{ dimensions[0] }}" height="{{ dimensions[1] }}"
+               {% if photo_number > 1 %}loading="lazy"{% endif %} decoding="async">
+        </a>
+      {% endif %}
+    {% endif %}
+  {% endfor %}
+{% endcapture %}
+{% if photo_number > 0 %}
+<div class="pswp-gallery" id="{{ include.name }}" data-lightbox>
+  {{ gallery_photos }}
 </div>
+{% endif %}
