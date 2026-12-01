@@ -22,3 +22,8 @@ strip-title:            Germany
 {% include vertical-delimiter.html%}
 ## <a href="https://de.wikipedia.org/wiki/Helgoland" data-de="Helgoland">Helgoland</a>
 {% include pswp-gallery.html name = "Helgoland" directory = "/Gallery/Germany/Helgoland/" %}
+
+{% include vertical-delimiter.html %}
+## <a href="https://en.wikipedia.org/wiki/Southern_Germany" data-language="en">Southern Germany</a><a href="https://de.wikipedia.org/wiki/S%C3%BCddeutschland" data-language="de" hidden>Süddeutschland</a>
+{: #southern-germany }
+{% include pswp-gallery.html name = "SouthernGermany" directory = "/Gallery/Germany/SouthernGermany/" %}

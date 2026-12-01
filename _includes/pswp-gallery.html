@@ -5,6 +5,9 @@
     {% assign filename = path_without_extension | split: "/" | last %}
     {% assign directory = path_without_extension | replace: filename, "" %}
     {% if directory == include.directory %}
+      {% if site.data.hidden_gallery_photos contains file.path %}
+        {% continue %}
+      {% endif %}
       {% assign size = filename | split: "_" | last %}
       {% if size != "thumb" %}
         {% assign dimensions = size | split: "x" %}
