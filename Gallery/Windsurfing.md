@@ -1,4 +1,9 @@
 ---
+title: Windsurfing
+title-de: Windsurfen
+nav-section: gallery
+front-title-de: Windsurfen
+strip-title-de: Windsurfen
 layout:             page
 nav-name:           windsurfing
 gallery-directory:  /Gallery/Windsurfing/

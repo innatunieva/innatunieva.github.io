@@ -1,4 +1,9 @@
 ---
+title: Germany
+title-de: Deutschland
+nav-section: gallery
+front-title-de: Deutschland
+strip-title-de: Deutschland
 layout:                 page
 nav-name:               germany
 gallery-directory:      /Gallery/Germany/
@@ -11,9 +16,9 @@ strip-title:            Germany
 
 
 {% include vertical-delimiter.html%}
-## [Hamburg](https://de.wikipedia.org/wiki/Hamburg)
+## <a href="https://de.wikipedia.org/wiki/Hamburg" data-de="Hamburg">Hamburg</a>
 {% include pswp-gallery.html name = "Hamburg" directory = "/Gallery/Germany/Hamburg/" %}
 
 {% include vertical-delimiter.html%}
-## [Helgoland](https://de.wikipedia.org/wiki/Helgoland)
+## <a href="https://de.wikipedia.org/wiki/Helgoland" data-de="Helgoland">Helgoland</a>
 {% include pswp-gallery.html name = "Helgoland" directory = "/Gallery/Germany/Helgoland/" %}

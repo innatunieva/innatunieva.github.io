@@ -1,14 +1,6 @@
 {% assign pswp-gallery-properties = include %}
-<script type="module">
-      import PhotoSwipeLightbox from '/photoswipe/dist/photoswipe-lightbox.esm.js';
-      const lightbox = new PhotoSwipeLightbox({
-      gallery: '#{{ pswp-gallery-properties.name }}',
-      children: 'a',
-      pswpModule: () => import('/photoswipe/dist/photoswipe.esm.js')
-    });
-    lightbox.init();
-</script>
- <div class="pswp-gallery" id="{{ pswp-gallery-properties.name }}">
+<div class="pswp-gallery" id="{{ pswp-gallery-properties.name }}" data-lightbox>
+            {% assign photo_number = 0 %}
             {% for file in site.static_files %}
             {% assign filepathwithoutextension = file.path | replace: file.extname,"" %}
                 {% assign filenameparts = filepathwithoutextension | split: "/" %}
@@ -21,10 +13,13 @@
                     {% assign width = proportions[0] %}
                     {% assign height = proportions[1] %}
                     {% assign thumb-file = filepathwithoutextension | append: "_thumb" | append: file.extname %}
+                        {% assign photo_number = photo_number | plus: 1 %}
                         <a  href="{{ file.path }}"
+                            aria-label="View photo {{ photo_number }}"
+                            data-de-label="Foto {{ photo_number }} ansehen"
                             data-pswp-width="{{ width }}"
                             data-pswp-height="{{ height }}">
-                          <img src="{{ thumb-file }}"/>
+                          <img src="{{ thumb-file }}" alt="" loading="lazy" decoding="async">
                         </a>
                   {% endif %}
                 {% endif %}

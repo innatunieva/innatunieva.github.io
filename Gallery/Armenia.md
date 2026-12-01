@@ -1,4 +1,9 @@
 ---
+title: Armenia
+title-de: Armenien
+nav-section: gallery
+front-title-de: Armenien
+strip-title-de: Armenien
 layout:                 page
 nav-name:               armenia
 gallery-directory:      /Gallery/Armenia/
@@ -11,13 +16,13 @@ strip-title:            Armenia
 
 
 {% include vertical-delimiter.html%}
-## [Dilijan National Park](https://en.wikipedia.org/wiki/Dilijan_National_Park)
+## <a href="https://en.wikipedia.org/wiki/Dilijan_National_Park" data-de="Nationalpark Dilidschan">Dilijan National Park</a>
  {% include pswp-gallery.html name = "Dilijan" directory = "/Gallery/Armenia/Dilijan/" %}
  
  {% include vertical-delimiter.html%}
-## [Temple of Garni and Azat Valley](https://en.wikipedia.org/wiki/Garni_Temple)
+## <a href="https://en.wikipedia.org/wiki/Garni_Temple" data-de="Tempel von Garni und Azat-Tal">Temple of Garni and Azat Valley</a>
  {% include pswp-gallery.html name = "Garni" directory = "/Gallery/Armenia/Garni/" %}
  
  {% include vertical-delimiter.html%}
-## [Monastery of Geghard and the Upper Azat Valley](https://en.wikipedia.org/wiki/Geghard)
+## <a href="https://en.wikipedia.org/wiki/Geghard" data-de="Kloster Geghard und oberes Azat-Tal">Monastery of Geghard and the Upper Azat Valley</a>
 {% include pswp-gallery.html name = "Geghard" directory = "/Gallery/Armenia/Geghard/" %}

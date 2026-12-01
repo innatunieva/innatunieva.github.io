@@ -1,0 +1,20 @@
+- id: home
+  url: /
+  en: Home
+  de: Startseite
+- id: gallery
+  url: /Gallery.html
+  en: Gallery
+  de: Galerie
+- id: projects
+  url: /Projects.html
+  en: Projects
+  de: Projekte
+- id: about
+  url: /About.html
+  en: About
+  de: Über mich
+- id: contact
+  url: /Contact.html
+  en: Contact
+  de: Kontakt

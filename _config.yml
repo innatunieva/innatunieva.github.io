@@ -1,11 +1,11 @@
 # Information
 # ===========
-title:              Tunieva Photography
-author:             Inessa Tunieva
-description:        Photography website of Inessa Tunieva
-url:                innatunieva.github.io
-email:              tunievaphotography@gmail.com
-github_username:    innatunieva
+title:              Inessa Hajek Photography
+author:             Inessa Hajek
+description:        Photography website of Inessa Hajek
+url:                https://www.tunievaphotography.com
+email:              inessahajek@gmail.com
+github_username:    inessahajek
 # Build
 # ===========
 # Options used by jekyll to build the website (in ./_site)
